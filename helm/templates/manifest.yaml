@@ -5,7 +5,8 @@ metadata:
   namespace: roboshop
 data:
   CART_ENDPOINT: "cart:8080"
-  DB_HOST: roboshop-dev.c0d4soae2u8h.us-east-1.rds.amazonaws.com
+  DB_HOST: mysql
+  #DB_HOST: roboshop-dev.c0d4soae2u8h.us-east-1.rds.amazonaws.com
 ---
 apiVersion: apps/v1
 kind: Deployment
