@@ -6,7 +6,6 @@ metadata:
 data:
   CART_ENDPOINT: "cart:8080"
   DB_HOST: mysql
-  #DB_HOST: roboshop-dev.c0d4soae2u8h.us-east-1.rds.amazonaws.com
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -18,7 +17,7 @@ metadata:
     project: roboshop
     tier: app
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels: # these labels are used to find the pods
       app: shipping
